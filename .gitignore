@@ -1,0 +1,23 @@
+# Credentials & secrets
+*.json
+.env
+.env.*
+*.pem
+*.key
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
